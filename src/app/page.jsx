@@ -123,7 +123,7 @@ function Page() {
       </div>
 
       {popup && (
-        <div className="fixed bottom-8 left-1/2 -translate-x-1/2 rounded-full bg-[#CBA135] px-6 py-3 text-sm font-medium text-[#1B1320] shadow-lg animate-bounce">
+        <div className="fixed top-8 left-1/2 -translate-x-1/2 rounded-full bg-[#CBA135] px-6 py-3 text-sm font-medium text-[#1B1320] shadow-lg animate-bounce">
           {popup} added to cart 🎉
         </div>
       )}
